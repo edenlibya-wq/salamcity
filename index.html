@@ -4,40 +4,39 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Salam City</title>
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #f9f9f9; color: #333; }
-    header { background: #1a5276; color: white; padding: 24px; text-align: center; }
-    header h1 { font-size: 2em; }
-    header p { margin-top: 8px; opacity: 0.85; }
-    main { max-width: 700px; margin: 40px auto; padding: 0 20px; }
-    .card { background: white; border-radius: 12px; padding: 32px; margin-bottom: 24px; box-shadow: 0 2px 8px rgba(0,0,0,0.07); }
-    h2 { color: #1a5276; margin-bottom: 12px; }
-    p { line-height: 1.7; color: #555; }
-    a { color: #1a5276; }
-    footer { text-align: center; padding: 24px; color: #aaa; font-size: 0.9em; }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon.png">
 </head>
 <body>
   <header>
-    <h1>Salam City</h1>
+    <img class="logo-icon" src="icon.png" alt="Salam City">
+    <img class="logo-text" src="logo-text.png" alt="Salam City">
     <p>L'application communautaire musulmane</p>
   </header>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="privacy-policy.html">Confidentialité</a>
+    <a href="delete-account.html">Supprimer mon compte</a>
+  </nav>
   <main>
     <div class="card">
-      <h2>Bienvenue</h2>
-      <p>Salam City est une application mobile permettant de trouver des mosquées, restaurants halal, commerces et services communautaires près de chez vous.</p>
+      <h2>Bienvenue sur Salam City</h2>
+      <p>Salam City est une application mobile communautaire permettant de trouver des mosquées, restaurants halal, commerces et services islamiques à proximité de chez vous.</p>
+      <p>Disponible sur Android. iOS bientôt disponible.</p>
     </div>
     <div class="card">
-      <h2>Pages légales</h2>
-      <p>
-        <a href="privacy-policy.html">Politique de confidentialité</a><br><br>
-        <a href="delete-account.html">Supprimer mon compte</a>
-      </p>
+      <h2>Fonctionnalités</h2>
+      <ul>
+        <li>Trouver les mosquées et horaires de prière</li>
+        <li>Localiser les restaurants halal et boucheries</li>
+        <li>Découvrir les commerces et services islamiques</li>
+        <li>Contribuer à la communauté (signalements, ajout de lieux)</li>
+        <li>Système de points et niveaux communautaires</li>
+      </ul>
     </div>
     <div class="card">
       <h2>Contact</h2>
-      <p>Pour toute question : <a href="mailto:contact.salamapp@gmail.com">contact.salamapp@gmail.com</a></p>
+      <p>Pour toute question ou suggestion : <a href="mailto:contact.salamapp@gmail.com">contact.salamapp@gmail.com</a></p>
     </div>
   </main>
   <footer>© 2026 Salam City. Tous droits réservés.</footer>
